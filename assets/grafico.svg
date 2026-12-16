@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430">
+<rect width="880" height="430" fill="#141210"/>
+<text x="70" y="40" font-family="monospace" font-size="20" fill="#ffb454">ARA 871 · curva do set (energia × BPM)</text>
+<line x1="70" y1="340.0" x2="840" y2="340.0" stroke="#33302a" stroke-width="1"/>
+<text x="42" y="344" font-family="monospace" font-size="12" fill="#9a9184">0</text>
+<line x1="70" y1="286.0" x2="840" y2="286.0" stroke="#33302a" stroke-width="1"/>
+<text x="42" y="290" font-family="monospace" font-size="12" fill="#9a9184">2</text>
+<line x1="70" y1="232.0" x2="840" y2="232.0" stroke="#33302a" stroke-width="1"/>
+<text x="42" y="236" font-family="monospace" font-size="12" fill="#9a9184">4</text>
+<line x1="70" y1="178.0" x2="840" y2="178.0" stroke="#33302a" stroke-width="1"/>
+<text x="42" y="182" font-family="monospace" font-size="12" fill="#9a9184">6</text>
+<line x1="70" y1="124.0" x2="840" y2="124.0" stroke="#33302a" stroke-width="1"/>
+<text x="42" y="128" font-family="monospace" font-size="12" fill="#9a9184">8</text>
+<line x1="70" y1="70.0" x2="840" y2="70.0" stroke="#33302a" stroke-width="1"/>
+<text x="42" y="74" font-family="monospace" font-size="12" fill="#9a9184">10</text>
+<rect x="92.1" y="232.0" width="52" height="108.0" fill="#ff7a1a" opacity="0.85"/>
+<text x="118.1" y="362" font-family="monospace" font-size="12" fill="#e8e0d0" text-anchor="middle">1</text>
+<text x="118.1" y="382" font-family="monospace" font-size="11" fill="#9a9184" text-anchor="middle">6A</text>
+<text x="118.1" y="224.0" font-family="monospace" font-size="12" fill="#ffd9a0" text-anchor="middle">4</text>
+<rect x="188.4" y="205.0" width="52" height="135.0" fill="#ff7a1a" opacity="0.85"/>
+<text x="214.4" y="362" font-family="monospace" font-size="12" fill="#e8e0d0" text-anchor="middle">2</text>
+<text x="214.4" y="382" font-family="monospace" font-size="11" fill="#9a9184" text-anchor="middle">5A</text>
+<text x="214.4" y="197.0" font-family="monospace" font-size="12" fill="#ffd9a0" text-anchor="middle">5</text>
+<rect x="284.6" y="178.0" width="52" height="162.0" fill="#ff7a1a" opacity="0.85"/>
+<text x="310.6" y="362" font-family="monospace" font-size="12" fill="#e8e0d0" text-anchor="middle">3</text>
+<text x="310.6" y="382" font-family="monospace" font-size="11" fill="#9a9184" text-anchor="middle">8A</text>
+<text x="310.6" y="170.0" font-family="monospace" font-size="12" fill="#ffd9a0" text-anchor="middle">6</text>
+<rect x="380.9" y="151.0" width="52" height="189.0" fill="#ff7a1a" opacity="0.85"/>
+<text x="406.9" y="362" font-family="monospace" font-size="12" fill="#e8e0d0" text-anchor="middle">4</text>
+<text x="406.9" y="382" font-family="monospace" font-size="11" fill="#9a9184" text-anchor="middle">8A</text>
+<text x="406.9" y="143.0" font-family="monospace" font-size="12" fill="#ffd9a0" text-anchor="middle">7</text>
+<rect x="477.1" y="124.0" width="52" height="216.0" fill="#ff7a1a" opacity="0.85"/>
+<text x="503.1" y="362" font-family="monospace" font-size="12" fill="#e8e0d0" text-anchor="middle">5</text>
+<text x="503.1" y="382" font-family="monospace" font-size="11" fill="#9a9184" text-anchor="middle">9A</text>
+<text x="503.1" y="116.0" font-family="monospace" font-size="12" fill="#ffd9a0" text-anchor="middle">8</text>
+<rect x="573.4" y="97.0" width="52" height="243.0" fill="#ff7a1a" opacity="0.85"/>
+<text x="599.4" y="362" font-family="monospace" font-size="12" fill="#e8e0d0" text-anchor="middle">6</text>
+<text x="599.4" y="382" font-family="monospace" font-size="11" fill="#9a9184" text-anchor="middle">10A</text>
+<text x="599.4" y="89.0" font-family="monospace" font-size="12" fill="#ffd9a0" text-anchor="middle">9</text>
+<rect x="669.6" y="151.0" width="52" height="189.0" fill="#ff7a1a" opacity="0.85"/>
+<text x="695.6" y="362" font-family="monospace" font-size="12" fill="#e8e0d0" text-anchor="middle">7</text>
+<text x="695.6" y="382" font-family="monospace" font-size="11" fill="#9a9184" text-anchor="middle">8B</text>
+<text x="695.6" y="143.0" font-family="monospace" font-size="12" fill="#ffd9a0" text-anchor="middle">7</text>
+<rect x="765.9" y="232.0" width="52" height="108.0" fill="#ff7a1a" opacity="0.85"/>
+<text x="791.9" y="362" font-family="monospace" font-size="12" fill="#e8e0d0" text-anchor="middle">8</text>
+<text x="791.9" y="382" font-family="monospace" font-size="11" fill="#9a9184" text-anchor="middle">7A</text>
+<text x="791.9" y="224.0" font-family="monospace" font-size="12" fill="#ffd9a0" text-anchor="middle">4</text>
+<polyline points="118.1,265.0 214.4,250.0 310.6,220.0 406.9,205.0 503.1,160.0 599.4,130.0 695.6,190.0 791.9,280.0" fill="none" stroke="#2ec4b6" stroke-width="3"/>
+<circle cx="118.1" cy="265.0" r="5" fill="#141210" stroke="#2ec4b6" stroke-width="3"/>
+<text x="118.1" y="253.0" font-family="monospace" font-size="11" fill="#2ec4b6" text-anchor="middle">119</text>
+<circle cx="214.4" cy="250.0" r="5" fill="#141210" stroke="#2ec4b6" stroke-width="3"/>
+<text x="214.4" y="238.0" font-family="monospace" font-size="11" fill="#2ec4b6" text-anchor="middle">120</text>
+<circle cx="310.6" cy="220.0" r="5" fill="#141210" stroke="#2ec4b6" stroke-width="3"/>
+<text x="310.6" y="208.0" font-family="monospace" font-size="11" fill="#2ec4b6" text-anchor="middle">122</text>
+<circle cx="406.9" cy="205.0" r="5" fill="#141210" stroke="#2ec4b6" stroke-width="3"/>
+<text x="406.9" y="193.0" font-family="monospace" font-size="11" fill="#2ec4b6" text-anchor="middle">123</text>
+<circle cx="503.1" cy="160.0" r="5" fill="#141210" stroke="#2ec4b6" stroke-width="3"/>
+<text x="503.1" y="148.0" font-family="monospace" font-size="11" fill="#2ec4b6" text-anchor="middle">126</text>
+<circle cx="599.4" cy="130.0" r="5" fill="#141210" stroke="#2ec4b6" stroke-width="3"/>
+<text x="599.4" y="118.0" font-family="monospace" font-size="11" fill="#2ec4b6" text-anchor="middle">128</text>
+<circle cx="695.6" cy="190.0" r="5" fill="#141210" stroke="#2ec4b6" stroke-width="3"/>
+<text x="695.6" y="178.0" font-family="monospace" font-size="11" fill="#2ec4b6" text-anchor="middle">124</text>
+<circle cx="791.9" cy="280.0" r="5" fill="#141210" stroke="#2ec4b6" stroke-width="3"/>
+<text x="791.9" y="268.0" font-family="monospace" font-size="11" fill="#2ec4b6" text-anchor="middle">118</text>
+<text x="70" y="412" font-family="monospace" font-size="12" fill="#9a9184">barras laranja = energia (1–10) · linha verde-água = BPM · rótulo = tom Camelot · Amanhecer no Terraço → Último Metrô → Neon na Avenida → Semáforo Verde → Maré Alta → Fervura → Pista de Vidro → Café das Seis</text>
+</svg>
